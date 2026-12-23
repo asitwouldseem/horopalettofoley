@@ -3283,12 +3283,6 @@
 		(uuid "6a6b089c-e850-4416-9b51-2825be456db1")
 	)
 	(junction
-		(at 193.04 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c00b68e7-1866-4bbe-98d4-db43a01e259f")
-	)
-	(junction
 		(at 190.5 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3554,36 +3548,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 99.06) (xy 193.04 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44eee740-7f68-49f0-a3e0-dd326541d46e")
-	)
-	(wire
-		(pts
-			(xy 193.04 105.41) (xy 199.39 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45a3e118-b46a-46d1-8df8-a14d24aad2dd")
-	)
-	(wire
-		(pts
-			(xy 193.04 102.87) (xy 199.39 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48a4f6a7-77ec-404d-ada8-fbaf7a7735b9")
-	)
-	(wire
-		(pts
 			(xy 53.34 147.32) (xy 59.69 147.32)
 		)
 		(stroke
@@ -3601,16 +3565,6 @@
 			(type default)
 		)
 		(uuid "4f41c20f-8f88-4615-9aa9-1ba712094019")
-	)
-	(wire
-		(pts
-			(xy 193.04 105.41) (xy 193.04 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54d47dd9-7562-4fca-8c4c-a9cb392b04c7")
 	)
 	(wire
 		(pts
@@ -3914,16 +3868,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 102.87) (xy 193.04 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe88982d-2490-498d-b636-991797c79a07")
-	)
-	(wire
-		(pts
 			(xy 250.19 121.92) (xy 250.19 130.81)
 		)
 		(stroke
@@ -4017,30 +3961,6 @@
 		(uuid "3e17e541-c23f-4d67-8de4-40e761a61723")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 218.9019 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "ALARM"
-		(shape input)
-		(at 177.8 102.87 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "46b76a67-2faa-49c5-abfb-47466533b8df")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.8881 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,30 +4185,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "ALARM"
-		(shape input)
-		(at 33.02 46.99 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f463c338-cc19-4f3d-8fec-50b8e8e343d3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.1081 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -6285,7 +6181,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CR1220"
+		(property "Value" "3V 1/2 AA"
 			(at 102.87 145.4784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6296,7 +6192,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Battery:Battery_Panasonic_CR1220-VCN_Vertical_CircularHoles"
+		(property "Footprint" "Keystone 1016:BAT_1016"
 			(at 99.06 144.526 90)
 			(hide yes)
 			(show_name no)
@@ -6620,84 +6516,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b6e02833-b954-414a-8263-2e72486f88df")
-		(property "Reference" "#PWR018"
-			(at 193.04 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 193.04 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "909e5f91-2b99-4518-b75d-6e1a8e61e615")
-		)
-		(instances
-			(project "horopalettofoley"
-				(path "/106ade46-3da6-4d07-a921-c550d32bf2f2"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 190.5 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -6769,88 +6587,6 @@
 			(project "horopalettofoley"
 				(path "/106ade46-3da6-4d07-a921-c550d32bf2f2"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 204.47 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c77f6d2b-6822-4d26-9cec-26fd1e0af6f7")
-		(property "Reference" "J5"
-			(at 205.74 102.8699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ALARM"
-			(at 205.74 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 204.47 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 204.47 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "843be4fb-4908-4b9c-af59-99c3573bbc9e")
-		)
-		(pin "2"
-			(uuid "d28c08ba-1e3a-4110-8384-7a473124e0d6")
-		)
-		(instances
-			(project "horopalettofoley"
-				(path "/106ade46-3da6-4d07-a921-c550d32bf2f2"
-					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -6935,84 +6671,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 193.04 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d5a61386-7b3d-4390-86d9-da23e1667acf")
-		(property "Reference" "#PWR017"
-			(at 193.04 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 193.04 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 193.04 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ad0806ed-f3d1-479e-9486-5479e2c88032")
-		)
-		(instances
-			(project "horopalettofoley"
-				(path "/106ade46-3da6-4d07-a921-c550d32bf2f2"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 190.5 29.21 0)
 		(unit 1)
@@ -7085,88 +6743,6 @@
 			(project "horopalettofoley"
 				(path "/106ade46-3da6-4d07-a921-c550d32bf2f2"
 					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 193.04 95.25 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e4d0ee6c-d442-44ab-8a03-d9bd20367f69")
-		(property "Reference" "R5"
-			(at 195.58 93.9799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1K"
-			(at 195.58 96.5199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
-			(at 194.818 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 193.04 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1981b73a-510b-48f1-be4e-dc6679c4048e")
-		)
-		(pin "1"
-			(uuid "c48e4a57-e454-441b-8282-a70637e9411f")
-		)
-		(instances
-			(project "horopalettofoley"
-				(path "/106ade46-3da6-4d07-a921-c550d32bf2f2"
-					(reference "R5")
 					(unit 1)
 				)
 			)
