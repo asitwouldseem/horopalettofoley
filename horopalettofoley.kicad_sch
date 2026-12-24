@@ -4282,30 +4282,6 @@
 		)
 		(uuid "ff5f1a67-c1ba-4403-ad72-66702fc4c1bc")
 	)
-	(global_label "COIL4"
-		(shape input)
-		(at 78.74 69.85 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "01bf35af-cd70-4af5-b946-26a3e917015c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.1681 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "COIL1"
 		(shape input)
 		(at 227.33 43.18 180)
@@ -4402,6 +4378,30 @@
 			)
 		)
 	)
+	(global_label "COIL2"
+		(shape input)
+		(at 78.74 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "563bf817-041b-4905-817e-7922206bfcab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.1681 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "COIL3"
 		(shape input)
 		(at 227.33 45.72 180)
@@ -4423,30 +4423,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "COIL1"
-		(shape input)
-		(at 78.74 62.23 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "626d7ea3-0dc6-47f3-ae59-9baa8f999260")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.1681 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -4474,6 +4450,30 @@
 			)
 		)
 	)
+	(global_label "COIL3"
+		(shape input)
+		(at 78.74 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f974503-7403-4bec-acfd-01612c564e5c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.1681 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "SCL"
 		(shape input)
 		(at 40.64 139.7 180)
@@ -4498,6 +4498,30 @@
 			)
 		)
 	)
+	(global_label "COIL4"
+		(shape input)
+		(at 78.74 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "80754978-0064-4c53-a95c-35400ca54251")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.1681 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "SDA"
 		(shape input)
 		(at 40.64 142.24 180)
@@ -4519,30 +4543,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "COIL3"
-		(shape input)
-		(at 78.74 58.42 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8861770e-36e7-4479-ab9c-0f3cebaf3322")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.1681 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -4642,9 +4642,9 @@
 			)
 		)
 	)
-	(global_label "COIL2"
+	(global_label "COIL1"
 		(shape input)
-		(at 78.74 66.04 0)
+		(at 78.74 62.23 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4652,9 +4652,9 @@
 			)
 			(justify left)
 		)
-		(uuid "eb21a487-74f5-4996-adaa-613b1eae174d")
+		(uuid "fdf8f317-1b17-4f6c-8c30-841d981ad687")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.1681 66.04 0)
+			(at 87.1681 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
